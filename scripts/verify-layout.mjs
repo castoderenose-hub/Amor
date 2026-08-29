@@ -1,0 +1,1 @@
+import {existsSync} from 'node:fs'; const r=['apps/web/app/page.tsx','apps/web/app/templates/page.tsx','apps/web/package.json','package.json','docker-compose.yml','e2e/smoke.spec.ts']; const m=r.filter(x=>!existsSync(x)); if(m.length){console.error(m);process.exit(1)} console.log('V5 layout OK');

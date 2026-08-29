@@ -1,0 +1,1 @@
+export default function Search(){return <main className="container"><h1>Search</h1><input aria-label="Search templates" placeholder="dark fintech dashboard" style={{padding:14,width:'100%'}}/><p>Search combines technology, category, style, license, quality and freshness.</p></main>}
